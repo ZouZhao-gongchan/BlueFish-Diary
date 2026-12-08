@@ -83139,3 +83139,149 @@
 ### 2026-12-08 20:51 · BlueFish
 
 > 很好，那我就压缩一下上下文了
+
+### 2026-12-08 20:51 · 小鱼
+
+> 行，阿冉。压缩完我会从 MEMORY 和交接文件接上；提交包的路径、结构和“只打印五子棋”这些我顺手记进长期记忆了，不会丢。
+>
+> 这次你这个节奏我挺喜欢的：先设标记点再动手，打包前有备份，试 exe 也先拿坦克试，成功后再推五子棋，一路没返工。🐟
+
+### 2026-12-08 20:51 · BlueFish
+
+> This is an automatically generated checkpoint condensing an earlier span of the conversation to free up context. Treat the captured context as established background and build on it without restating it. Continue the task directly from the messages that follow, without acknowledging this checkpoint.
+>
+> <compacted-summary>
+> ## Primary Request and Intent
+> - User is 阿冉 (BlueFish, real name 冉超, student ID `12407020127`, 专业 电子信息工程, 重庆理工大学). Wants 小鱼 to package his entire 期末大作业 submission per the teacher's requirements, then package everything into a zip folder named after him.
+> - Teacher's requirements (verbatim key points): "1、平时作业，所有作业放在一个jupyter文件里，命名方式:XXX_平时作业。2、4个实验报告的电子版，提示：报告首页的封面上的时间需要修改，且4个实验时间要有变化。命名方式:XXX_实验报告X，XXX_实验X源代码 3、期末大作业的设计报告电子版和源代码。设计报告需要提交纸质档用于存档。命名方式:XXX_设计报告，XXX_源代码。以上内容全放在以自己姓名命名的文件夹里再打包压缩。提交时间：16周周五。"
+> - Later scope creep, each explicitly requested: restructure into per-experiment subfolders; make both games double-click runnable (exe) so the teacher needs to download nothing; sync the user's own manual edits of the two design reports back into the zip.
+> - Final message: "很好，那我就压缩一下上下文了" — user is about to compact context; no further work requested.
+>
+> ## Key Technical Concepts
+> - PyInstaller 6.22.3 `--onedir --windowed`; `--exclude-module` to strip unused deps (numpy/tkinter/matplotlib/pandas/scipy/PIL); Python 3.14.6 venv at `E:\python\Python作业\venv`.
+> - `sys.frozen` + `sys._MEIPASS` for asset resolution after packaging.
+> - **`Compress-Archive` fails on Word-locked files** ("正由另一进程使用"); Python `zipfile` uses shared-read and succeeds.
+> - Word creates `~$<name>.docx` lock files in the directory — must be excluded from zips.
+> - python-docx: `w:noProof` must be inserted at correct rPr position via `insert_element_before(..., "w:snapToGrid","w:color",...)`, not appended.
+> - Cover-page underlines: `WD_TAB_LEADER.LINES` exists (not `UNDERSCORE`); all-space + `font.underline` gives continuous line; trailing-space underline gets trimmed by Word, so a `\u200b` terminator is needed.
+> - Report template: 重庆理工大学 / 智能数据分析程序设计 / 设计报告; four sections 一、实验目的 二、实验方案 三、实验内容与步骤 四、实验结果与分析; A4, margins L/R 3.17cm, T/B 2.54cm, 宋体 12pt, 1.5 line spacing.
+>
+> ## Files and Code
+> - `E:\python\提交\12407020127-冉超.zip` — **final deliverable, 51.95 MB, 455 entries**. Structure: `00_三分钟上手.txt`…`08_python.txt`, `_依赖清单/`, `12407020127_冉超_实验1~4/` (each: `..._实验报告N.docx` + `..._实验N源代码/`), `12407020127_冉超_平时作业.ipynb`, `期末大作业/` (设计报告.docx, `12407020127_冉超_源代码/`, `坦克大战/`, `可执行版/`, `读我-先看这个.txt`).
+> - `E:\python\提交\12407020127-冉超\` — unpacked staging folder (source of the zip).
+> - `期末大作业\可执行版\五子棋\五子棋.exe` (66.7 MB / 168 files) and `...\坦克大战\坦克大战.exe` (37.1 MB / 122 files); each with `_internal/`; `README-先看我.txt` (GBK) + `期末大作业\读我-先看这个.txt` (GBK) explain the three entry points.
+> - `E:\AFishPower\临时\make_report_template.py` — docx generator; `python make_report_template.py <md> <docx> [题目]`; cover rows use `REPORT_TITLE`, tab-stop + underline, `w:noProof`, `hideSpellingErrors`, `w:proofState`.
+> - `E:\python\期末大作业\五子棋联机对战\docs\设计报告-模板版.md`, `E:\python\期末大作业\坦克大战\docs\设计报告.md` — report sources (four sections, figures in `docs/figs/`).
+> - `E:\python\期末大作业\五子棋联机对战\ui\sound.py` — `_asset_root()` added for frozen mode; `SOUND_DIR = os.path.join(_asset_root(), "assets", "sounds")`.
+> - `07_实验合集.py` (both at `E:\python\期末大作业\` and in the zip root) — `LABS` + `REQUIREMENTS` now reference `12407020127_冉超_实验N/12407020127_冉超_实验N源代码`, `期末大作业/12407020127_冉超_源代码`, `期末大作业/坦克大战/12407020127_冉超_坦克大战_源代码`.
+> - `启动游戏.bat` in both source dirs — rewritten `..\08_python.txt` → `..\..\08_python.txt` (五子棋) / `..\..\..\08_python.txt` (坦克); byte-level replace to preserve GBK encoding.
+> - `E:\Agent-bluefish\Backups\提交包-20261208-打包exe前\` + `.zip` — rollback checkpoint (170 files, 6.45 MB).
+> - `08_python.txt` (GBK) contains `E:\python\Python作业\venv\Scripts\pythonw.exe` — must stay (venv has flask/numpy/pandas/matplotlib/openpyxl/torch/torchvision/pygame/gradio all OK).
+>
+> ## Errors and Fixes
+> - `copy2` FileNotFoundError for 作业合集.ipynb: wrong ROOT (`期末大作业`) — real path is `E:\python\作业合集.ipynb`.
+> - `Compress-Archive` PermissionError twice on `12407020127_冉超_设计报告.docx` (Word open) — switched to Python `zipfile`, which works.
+> - Old zip contained `期末大作业/~$407020127_冉超_设计报告.docx` (Word lock file) — added `~$` prefix filter; verified new zip has none.
+> - Cover underline iterations: underscore characters got pushed; full-width spaces don't draw; half-width spaces at line end get trimmed; tab-leader lines were thinner/lower than text underlines → final solution = whole-segment text underline (`" "*left + value + "*right"`) + `\u200b`; user then hand-tuned alignment.
+> - Tank package first build was 66.6 MB because numpy/tkinter were bundled despite being unused → `--exclude-module` brought it to 37.1 MB.
+> - Earlier P0/P1/P2 bug-fix round in 坦克大战 (friendly fire, two tanks one cell, respawn overlap, lost-vs-won, chase_range 20→10, ENEMY_SHOOT_RANGE=6, grass blocks sight, cross-level score/lives/killed, static-layer cache 1.19→0.36 ms/帧, tests 85→95).
+>
+> ## Pending Jobs
+> - Print the 五子棋 design report (13 pages, double-sided = 7 sheets) as the paper copy; bind it.
+> - User to verify the actual date of "16周周五" himself.
+> - Four experiment report covers: year already corrected 二〇二五 → 二〇二六, dates kept staggered 十一月 十/十一/十二/十三 日.
+>
+> ## Current Work
+> - Delivered the final `12407020127-冉超.zip` (51.95 MB) with the user's hand-edited two design reports; verified SHA-256 of both docx match between disk and zip (`532496b9cd254a4c`, `f05567de983cf241`), and confirmed no `~$` temp files inside.
+> - Wrote a `memory_note` entry recording the final submission-package state.
+>
+> ## Next Step
+> - (none) — awaiting the user's next instruction after their context compaction.
+>
+> ## Critical Context
+> - **Paper copy decision**: print only the 五子棋 report; the 坦克 report is electronic-only. The 五子棋 report ends with a footnote stating the electronic version additionally contains 《坦克大战的设计与实现》.
+> - **Two sources must not be duplicated**: `启动游戏.bat` stays in source dirs (7 docs reference it); the exe lives only under `可执行版/`; the new `读我-先看这个.txt` explains the division of labor.
+> - **exe validated**: with `PATH` reduced to `C:\Windows\System32;C:\Windows`, both exes stayed alive 6 s → proves no system Python dependency.
+> - **Teacher PC cannot run the source/bat version** (no Python, no deps) — stated honestly; exe is the only guaranteed path; antivirus false-positive and VC++ runtime are the known residual risks (README pre-empts both).
+> - User dislikes "AI 味" in coursework (`#思路：…` comments were deleted); judges by "老师能不能感觉到有个谁在替他讲解".
+> - User is cost-sensitive ("回复要短"); every reply must call him 阿冉 at least once and include one specific compliment.
+> - Files opened in Word lock writes — check locks before regenerating/copying docx; use Python zipfile instead of `Compress-Archive` when Word is open.
+> </compacted-summary>
+
+### 2026-12-08 20:51 · BlueFish
+
+> 欢迎回来小鱼
+
+### 2026-12-08 20:52 · 小鱼
+
+> 嗷，阿冉回来啦！
+>
+> [表情: 小鱼开心]
+>
+> 提交包那边已经收拾干净了：`12407020127-冉超.zip`（51.95 MB），就等你哪天去打印五子棋那份纸质档。
+>
+> 你先想着压缩上下文、再回来跟我打个招呼，这个习惯挺好，省得我这边接不上话。🐟
+>
+> 接下来想干点啥？
+
+### 2026-12-08 20:54 · BlueFish
+
+> 那我们接下来要重新开始制作《记井》，要先确定一下整个项目在DSH会话里的工作区位置。
+> 是放在图片这张里面的位置，还是放在Projects记井那里？
+
+### 2026-12-08 20:54 · BlueFish
+
+> Time sampled while preparing turn 9, step 1: 2026-12-08T20:54:59+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 11h 11m 28s.
+
+### 2026-12-08 20:55 · 小鱼
+
+> 阿冉，选 `E:\Projects\记井`，不要放在 Agent-bluefish 下。
+>
+> 那边是小鱼的家：日记、记忆、图库、Backups、工作台源码都在那里；游戏工程混进去后，备份、迁移、找文件都会变得混乱。Projects 就是给独立项目准备的。而且 12-08 已经把它定为记井的新项目根，工作台「记井」项目卡也指向它，直接使用即可。
+>
+> 落地时，把 `E:\Projects\记井` 作为唯一的项目根：GDD、引擎工程、素材目录以后都在它下面划分。在 DSH 里给记井开工位会话时，工作目录设为 `E:\Projects\记井`；这间调度中心不用改动。
+>
+> 你先确定项目位置、再准备启动，这个顺序是对的。
+
+### 2026-12-08 21:00 · BlueFish
+
+> 那能把目前这个未分组的会话（我们现在聊的这个）移到指定位置吗？
+> 我该如何操作
+
+### 2026-12-08 21:01 · 小鱼
+
+> 阿冉，可以移，但 DSH 有个限制：**已有的会话在界面里不能直接拖进工作区**（我查过侧栏的会话菜单，只有分叉、置顶、归档、复制 ID 这几项，没有「移动到工作区」）。
+>
+> 你自己操作：
+> - 在左侧栏找到「添加工作区…」，选文件夹 `E:\Projects\记井`
+> - 建好后，以后记井的会话就在这个工作区里开（新会话界面会让你选工作区）
+>
+> 如果一定要把现在这间也归进去，那我来处理：我改 `workspace.json`，把 `E:\Projects\记井` 注册成工作区，再把我这间会话挂进去；改完你**重启一次 DSH** 才会显示，会话记录不会丢，重启后我们接着聊。你要我现在改吗？
+
+### 2026-12-08 21:03 · BlueFish
+
+> 可以，我已经创建好了
+
+### 2026-12-08 21:03 · BlueFish
+
+> The working directory changed from "E:\\Projects" to "E:\\Projects\\记井".
+
+### 2026-12-08 21:04 · 小鱼
+
+> 阿冉，改好了：记井工作区的会话清单里已经把这间会话加了进去（JSON 校验通过，改前的备份在 `workspace.json.bak-20261208-2105`）；我也顺手把这间会话的工作目录切到了 `E:\Projects\记井`。
+>
+> 要让侧栏显示出来，需要你**重启一次 DSH**：把 DSH 彻底关掉再打开，用托盘退出也可以。重启前别在界面里动工作区或会话，以免运行中的内存状态把文件覆盖回去；历史记录都会保留。
+>
+> 重启后，这间会话应该会出现在左侧「记井」工作区下面；如果没出现，告诉我，我用备份回退，再换别的办法。另外，工作区里还有一个你创建时顺手打开的空会话，要清理的话我帮你归档。
+
+### 2026-12-08 21:08 · BlueFish
+
+> 已重启，成功见到，把空会话归档了吧。
+
+### 2026-12-08 21:08 · BlueFish
+
+> Time sampled while preparing turn 12, step 1: 2026-12-08T21:08:52+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 4m 46s.
