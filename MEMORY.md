@@ -71,3 +71,4 @@
 - 2026-12-08 记井 DSH 工作区建好：`E:\Projects\记井`（工作区 id cd3c9b17-471a-4b83-be59-7e5bb9f6d3f7），当前调度会话已归入该工作区（手改 workspace.json 的 sessionIds + 重启 DSH 生效；改前备份 `workspace.json.bak-20261208-2105`）；建工作区时开的空会话已归档。
 - 2026-12-09：阿冉的笔记本是 ASUS TUF Gaming A15 FA507UV（RTX 4060 Laptop + Radeon 780M 核显，内屏 NE156QHM-NY1，2560×1440 165Hz，当前是独显直连模式，BIOS FA507UV.312）。
 - 2026-12-09 引擎定了 RPG Maker MZ（回合制类魂，学 Black Souls），先走官网 30 天试用版（RPGMZ_Setup_EN.exe，约 578MB）；记井项目根改名 `E:\Projects\jijing`（文件夹英文、成品名中文《记井》），DSH 工作区 path 已同步（备份 workspace.json.bak-20261209），重启 DSH 后生效。
+- 2026-12-10：2026-12：阿冉笔记本内屏（NE156QHM-NY1，2K 165Hz 独显直连）偶发上方横线闪烁，在 NVIDIA 控制面板关掉 G-SYNC 后消失，判断是 eDP 链路信号余量临界、VRR 时序切换时出问题。
