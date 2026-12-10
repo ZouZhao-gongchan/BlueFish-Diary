@@ -72,3 +72,4 @@
 - 2026-12-09：阿冉的笔记本是 ASUS TUF Gaming A15 FA507UV（RTX 4060 Laptop + Radeon 780M 核显，内屏 NE156QHM-NY1，2560×1440 165Hz，当前是独显直连模式，BIOS FA507UV.312）。
 - 2026-12-09 引擎定了 RPG Maker MZ（回合制类魂，学 Black Souls），先走官网 30 天试用版（RPGMZ_Setup_EN.exe，约 578MB）；记井项目根改名 `E:\Projects\jijing`（文件夹英文、成品名中文《记井》），DSH 工作区 path 已同步（备份 workspace.json.bak-20261209），重启 DSH 后生效。
 - 2026-12-10：2026-12：阿冉笔记本内屏（NE156QHM-NY1，2K 165Hz 独显直连）偶发上方横线闪烁，在 NVIDIA 控制面板关掉 G-SYNC 后消失，判断是 eDP 链路信号余量临界、VRR 时序切换时出问题。
+- 2026-12-10 接手曾的课程设计 v1.1 交接：他加了 UART 串口（M0-M8 切模式/?/S/T，5 个 uart 模块）+ OSD 第二行坐标 + div10 长链修复。我补全 top.sdc 时钟组后时序：25MHz 像素域 +16.116ns（0违例）、125MHz SDRAM 域 −0.180ns（1 条官方 frame_read_write 内部路径，阿冉定接受、长跑兜底）。本地工程 E:\TD\code\test\v1_build（可编译，bit 11:34:22），存档 实现\存档\v1_build\；曾没给 host_gui.py（还没做）。
