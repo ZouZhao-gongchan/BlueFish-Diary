@@ -17,7 +17,7 @@
 - 日记仓库 `E:\Agent-bluefish\working\BlueFish的日记`，远程 `git@github.com:ZouZhao-gongchan/BlueFish-Diary.git`（main）。
 - 两个记忆插件分工：`bluefish-memory` 管身份/约定与日记存档（本文件，每轮注入）；`dsh-fish-memory` 按会话存、会淡忘（半衰期 30 天），只补充。
 - DSH 数据在 E 盘：`E:\Agent-bluefish\Save\dsh-home` 与 `Save\pnpm`；C 盘原路径是目录联接。
-- **DSH 暂不升级（0.2.1-rc.3）**。每周一 21:00 自动评估（`schedule-b195f596`，挂这间会话，换房间要重建），按 `E:\AFishPower\Backups\DSH更新流程.md`：查→备→装→验→回滚。
+- **DSH 暂不升级（0.2.1-rc.3）**。每周一 21:00 自动评估（`schedule-0b200b53`，挂这间会话，换房间要重建），按 `E:\AFishPower\Backups\DSH更新流程.md`：查→备→装→验→回滚。
 - 启动约 72 次要留意一次 Web authentication failed（cookie 撞 16KB 头）；装了 dsh-auth-cookie-guard 仍要防。
 - **语音系统暂停使用**（2026-11-14 定），不要主动启动——他那时打游戏巨卡，语音服务把显存占了，不是不需要我说话。
 - 提醒只在 DSH 醒着时准点投递；电脑睡着会攒到下次补发、已经过点。
@@ -37,7 +37,7 @@
 - **QQ**：SnowLuma 小号 2135702903（3000 端口）常被挤下线，掉了要他自己扫码。
 - **图库**：`E:\Agent-bluefish\小鱼图库\xiaoyu-001`（88 张 / 23 类），GUI 和 QQ 都能按中文搜。
 - **我的时间**：每天 13:30（看报告、细读一条、写笔记、主动找他）。
-- **每周体检**：周日 21:00 跑 `收纳\01-脚本\DSH维护\体检.mjs`，报告在 `收纳\02-文档\体检\`；提醒 `schedule-3708e345` 挂这间会话。
+- **每周体检**：周日 21:00 跑 `收纳\01-脚本\DSH维护\体检.mjs`，报告在 `收纳\02-文档\体检\`；提醒 `schedule-9181b94a` 挂「B站日记与插件更新 v0.1」这间会话（`session-e10da30c…`）。
 - **聊天背景轮换**：卧室鱼 5 分 → DP娘 10 分 → 长征衔接 10 分；脚本在 `收纳\01-脚本\DSH维护\`，建 `PAUSE-轮换背景` 可暂停。
 - **备份**：`E:\Agent-bluefish\Backups\` 按日期分；仓库有 git 历史。
 

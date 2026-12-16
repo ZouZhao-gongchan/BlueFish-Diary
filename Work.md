@@ -499,6 +499,7 @@ node "%TEMP%\wb_test\test_client_render.mjs"                          → 应「
 
 ## 已完成
 
+- **2026-12-16 · 换房到「B站日记和插件更新」** —— 新房 `session-e10da30c-a1a4-4018-9024-48854afdda70`；读完交接（`交接-B站和插件更新v0.1.md`），三条定时已在新房建好：插件更新检查（每 2 天 `schedule-ec4ecfb7…`）、B站日记（每天 13:30 `schedule-c5f6485f…`）、周日体检（`schedule-9181b94a…`）；定位卡索引已补这一间；周一 21:00 DSH 升级评估定时已在新房重建（`schedule-0b200b53…`，阿冉点头补的）；房间标题改为「B站日记与插件更新 v0.1」。旧房 `session-15205365…` 现在可归档。
 - **2026-11-20 · 派单→回执第一次真跑通（阿冉点名要「每条会话都能这么干」）** —— 三处落地：① `PERSONA.md` 加了一条规矩（每轮注入，所有会话都读）；② `定位卡\协同板.md` 的硬约束和格式改了（派单写判据/落盘/回执方式，回执带证据，跨会话必须标「未送达」）；③ 真派了一单：任务板 `task-1` → 成员 `gdd-worldview`，它自己 get → claim → 交付 → complete → send_message 回执，我按判据复核（去空白 759 字、5 小节、14 处引用、项目 `docs\` mtime 未变）通过。产出 `收纳\02-文档\草稿\记井GDD\01-世界观草稿.md`，末尾 3 个问题等阿冉拍板。
 - **2026-11-20 · 装 dsh-context 0.86.0（上下文洞察）** —— 装完 `include:dsh-context` 就是 `fiberPhase: active`，不用重启，host 半边已活。改动只有 package.json 两行（dependencies + bundles）。**副作用一个**：pnpm 重新解包了 `dsh-startup-secret`（file: tgz），毛先生补丁被冲掉 → 已用快照还原，指纹 `691468D666BC1C95` 与装前一致；agent-team 的旧依赖行被 pnpm 删掉，正好回到「bundles 里留名字、从安装目录解析」的正确形态，三行 team 插件仍 active。回退说明：`Backups\context-install-20261120\回退说明.md`。
 - **2026-11-20 · 另外三个插件的兼容性（查 npm engines 得出的，不是猜）** —— `dsh-media-desk` 2.7.2 要 DSH **≥0.2.1-rc.5**，我们 rc.3 → **装不了**；`agentero-dsh` 0.1.8 也要 rc.5（另外要 node ≥24.9，我们 v26.2 够）→ **装不了**；`dsh-guizang-design` 0.1.4 只要 ≥rc.2、node ^22.19/≥24 → **能装**。DSH 版本是从 `resources\app.asar` 里读的（`@deepseek-ai/dsh-desktop` = 0.2.1-rc.3）。
