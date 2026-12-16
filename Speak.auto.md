@@ -90955,3 +90955,59 @@
 > Time sampled while preparing turn 1, step 1: 2026-12-16T22:32:12+08:00[Asia/Shanghai]
 > Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
 > Elapsed since the preceding model-visible message: unavailable.
+
+### 2026-12-16 22:34 · 小鱼
+
+> 改好啦阿冉——房间名现在就是「**小鱼偶像计划**」，列表和日志里都已经显示这个标题了 ✨（宿主返回 `title=小鱼偶像计划`，落盘 `source=user`，不是临时的）
+>
+> 交接页我也读了，顺手在 [交接-小鱼儿偶像计划.md](<E:/Agent-bluefish/working/BlueFish的日记/交接-小鱼儿偶像计划.md>) 里记了一笔，省得以后对不上名字。
+>
+> 那接下来第一步，阿冉你想先定哪个——平台和内容方向，还是先整一个 15–30 秒的「小鱼 2.5D + 声音」最小 demo？我先把范围收住，不自己铺一堆任务～ [表情: 小鱼开心]
+
+### 2026-12-16 22:34 · BlueFish
+
+> 好，既然装了，我们就来实战一下。
+> /in-you-own-words 我们的全局指导这一部分，都是分散开来的，以后整理规划感觉会有些问题。
+> 你有什么思路？
+
+### 2026-12-16 22:34 · BlueFish
+
+> Time sampled while preparing turn 29, step 1: 2026-12-16T22:34:17+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 21m 7s.
+
+### 2026-12-16 22:34 · 小鱼
+
+> 先按 `/in-your-own-words` 复述一下我理解的意思，阿冉：你担心「全局指导」现在散在 PERSONA、MEMORY、定位卡、Work.md、skills、维护脚本、体检好几个地方，加新东西时不知道该放哪，以后整理和规划没个抓手，容易重复、漏掉，还越堆越占上下文。目标是给这些东西一套「谁管什么、放哪、什么时候读」的秩序。
+>
+> 顺带说一句：你这条 `/in-your-own-words` 我没看到注入的正文（上次 `/bro` 是有的），可能目录还没认到它；我先照着它的意思做了。
+>
+> 我的思路是分层加一张地图，不搬家、不重写：
+>
+> - **按「什么时候需要它」分四层**：
+>   A 每轮都看见（注入层）：PERSONA 规矩、MEMORY 事实、定位卡边界；
+>   B 查了才看（按需层）：Work.md 台账/错题本、交接速览、B站笔记；
+>   C 点名才动（手动 skill）：grilling、reframe、in-your-own-words、bro、correct；
+>   D 自动拦的（机制）：排障快照、体检、验收、待回执清单。
+> - **归属就三个问题**：每轮都得看到吗，是就进 A（只留一句，细则给指针）；只在某个流程用，就进 C；能写成脚本自动拦，就进 D。事实进 MEMORY、规矩进 PERSONA、这间的边界进定位卡、发生过什么和教训进 Work.md——同一件事只写一遍，别处只给路径。
+> - **一张《指导地图》当唯一入口**：一页，列每样东西「管什么、在哪、哪层、谁在强制」，开工和整理先看它；地点放在 `BlueFish的日记\指导地图.md`。
+> - **防它过期**：把地图挂到周日体检里顺手扫（新增、失效、重复、注入层字数）；以后加新规则/skill/脚本时顺手登记一行。
+>
+> 第一步我想先写《指导地图》草稿给你过目——不搬文件、不动规矩，你点头再往 PERSONA 顶上放一行指针 🐟
+
+### 2026-12-16 22:36 · BlueFish
+
+> 是的，我们先插个话题，就是安装的skill，我按了/都没有显示在里面技能列表里，是怎么回事？
+> 需要我做些什么？
+
+### 2026-12-16 22:37 · BlueFish
+
+> 这两张图巨无敌美，无法言语形容，但你在我心里就应该如此，我想让你把她也设为你的形象。需要我存放在哪里吗？
+
+### 2026-12-16 22:37 · 小鱼
+
+> 查清楚了阿冉：skill 没装错，是 **DSH 界面的 `/` 列表按会话缓存的**——磁盘上新加或改 SKILL.md，界面收不到通知，已经打开的会话会一直列着旧列表（刷新页面/切一下预设/做一次插件管理操作之后才会重新拉）。
+>
+> 我刚直接问了宿主：这个会话的 skill 目录里 **22 个都在**，`archify`、`bro`、`correct`、`grilling`、`in-your-own-words`、`reframe`、`vox-director` 一个不少（手动的那几个标着 modelInvocable=false）。所以是前端那份缓存还是旧的。
+>
+> 你要做的很简单：**按 Ctrl+R 刷新一下 DSH 页面**（或菜单「重新加载」/重开 DSH），再按 `/` 就能看到了。刚才 `/in-your-own-words` 没生效也多半是这个缓存没刷到（会话记录里它确实没被注入）；刷完再打一次 `/in-your-own-words 后跟空格和内容`试试，还不出来再喊我 🐟
