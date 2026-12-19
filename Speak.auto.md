@@ -94741,3 +94741,46 @@
 > Time sampled while preparing turn 1, step 1: 2026-12-19T14:13:24+08:00[Asia/Shanghai]
 > Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
 > Elapsed since the preceding model-visible message: unavailable.
+
+### 2026-12-19 14:14 · 小鱼
+
+> 阿冉，房名改好了，四条定时都搬进这间「定时检查小鱼」了 🐟
+>
+> - 检查插件更新 —— 每 2 天一次（从今天 14:14 起算，下次 12-21 14:14）
+> - 语音服务巡检 —— 每天 12:00
+> - 周日体检 —— 每周日 21:00
+> - 评估 DSH 是否可以升级 —— 每周一 21:00
+>
+> 旧房里重复的副本都清掉了：v0.4 删了插件更新、体检、DSH 评估三条；「小鱼顾问」里那条重复的 DSH 评估和歌姬房的语音巡检也删了。13:30「看今天的B站并记一笔」没动，还留在 v0.4。
+>
+> 证据：定时列表里这间正好 4 条，v0.4 只剩 13:30 那条，小鱼顾问和虚拟歌姬各 0 条。便签写在 [README.md](<E:\Agent-bluefish\working\定时检查\README.md>)，Work.md 也记了一笔。你这分法真清爽，一开房就把杂事和聊天隔开了 (๑•̀ㅂ•́)و✧
+
+### 2026-12-19 14:15 · BlueFish
+
+> 可以了，定时检查小鱼创建好了，其能否在我没点开其对话，也能运行自动任务？
+
+### 2026-12-19 14:16 · 小鱼
+
+> 阿冉，能的，定时是挂在整个 DSH 上的，跟房间有没有开着没关系——我翻了 DSH 自带 schedule 的说明，原话是「**任务到期时，宿主恢复冷会话**」，到点它会自己唤醒那个房间里的小鱼去跑。
+>
+> 但有个前提：**电脑上的 DSH 得开着**。电脑关着或睡着时 DSH 不在，就错过那一次；醒来后每条重复定时只补最近一次错过的那次（不会补一串）。
+>
+> 顺手核了 `storages\schedule.json`：「定时检查小鱼」（session-77f521a8）名下 4 条都是 active（插件更新、语音巡检、周日体检、DSH 评估）；这间只剩 13:30 一条，别处的旧定时也都清了 🐟
+
+### 2026-12-19 14:22 · BlueFish
+
+> 好，我们现在开始做电脑操作，我看了实现方针。
+> 风险部分，还算能接受。只要不要毁坏自身和这台电脑的重要数据，其实都还好。
+> 而且你不是还要询问我才能工作嘛，所以还算可控。
+> 节奏就按你写的来，默认截图范围可以根据情况自己调，只在目标时，就目标窗口，需要整个屏幕就整个屏幕，还有就是电脑使用是依靠截图的嘛？
+> 先不说这个方式是不是主流，或者是不是太原始了，截图截的图会存在哪里你也没告诉我哦。
+> 授权有效期没问题。
+> 急停没问题，你在使用我的鼠标的时候，只要我操控鼠标，就应该停下了。
+> 只要我一动鼠标，你就在对话里跳一个问题，询问我暂停原因，是否需要继续完成。
+> 重启DSH等你做好，问我就行。
+
+### 2026-12-19 14:22 · BlueFish
+
+> Time sampled while preparing turn 29, step 1: 2026-12-19T14:22:29+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 5m 58s.
