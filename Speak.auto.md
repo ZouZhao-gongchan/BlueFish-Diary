@@ -96511,3 +96511,26 @@
 > Time sampled while preparing turn 2, step 34: 2026-12-20T00:29:18+08:00[Asia/Shanghai]
 > Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
 > Elapsed since the preceding step context: unavailable.
+
+### 2026-12-20 00:33 · 小鱼
+
+> 阿冉，根因找到了，是 **Watt Toolkit（Steam++）的 hosts 加速在捣乱** 🐟
+>
+> - 它把 `github.com`、`api.github.com`、`github.githubassets.com` 等全写进 hosts，指向 `127.0.0.1`，由它自己的加速器在本地 443 做代理，所以侧边栏浏览器（Electron webview）打开就「页面加载失败」。
+> - 更要命的是**它盯着 hosts**：我刚把 IP 改成真实的，不到 1 秒它就改回 `127.0.0.1`（实测两次）。12-17 那次修法（把 github 钉到 20.27.177.113）就是这么复发的。
+> - 我实测了直连：`github.com`→20.27.177.113/20.205.243.166、`api.github.com`→20.205.243.168、`githubassets`→185.199.108.154 都通、证书也对，系统 DNS 也能解析。**GitHub 本来直连就行，不需要 Steam++ 这条加速。**
+>
+> 已经做了的：
+> - 写好脚本 `收纳\01-脚本\DSH维护\github-hosts-fix.mjs`（备份→钉 IP→装 2 分钟守护计划任务→验证，也能 `uninstall` 恢复）。
+> - 临时装上试跑过，发现和 Steam++ 打架（改完 1 秒被改回），**已卸载守护任务并把 hosts 恢复原样**，不给你留乱七八糟的状态。
+>
+> 一劳永逸要你点一下（Watt Toolkit 不认命令行，得走它界面）：
+> 1. 打开托盘的 **Watt Toolkit → 网络加速**，把 **GitHub 的加速取消勾选**（或者不用 hosts 加速模式 / 干脆退出它——Steam/Twitch 要加速的话只留那些就行）。
+> 2. 弄完跟我说一声，我立刻跑一遍修复脚本：钉 6 个关键域名到实测 IP + 重新装守护，以后它再动 hosts 也会 2 分钟内自动修回。
+> 3. 如果那样它还会抢 hosts，备选是「锁 hosts 写权限」或「给 DSH 加启动参数绕过 hosts」——这两个更霸道，要你点头我才动。
+>
+> 先这样，等你在 Watt Toolkit 里把 GitHub 加速关掉 / 退出它，我来收尾。
+
+### 2026-12-20 00:34 · BlueFish
+
+> 我已经关掉了
