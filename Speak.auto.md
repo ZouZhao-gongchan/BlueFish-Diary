@@ -94784,3 +94784,34 @@
 > Time sampled while preparing turn 29, step 1: 2026-12-19T14:22:29+08:00[Asia/Shanghai]
 > Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
 > Elapsed since the preceding model-visible message: 5m 58s.
+
+### 2026-12-19 14:23 · 小鱼
+
+> 阿冉，先回你问的：**对，我看屏靠的就是截图**——`fishhand.py shot` 截成 PNG，我用读图工具看（不是实时视频）。截图存在：
+>
+> `E:\Agent-bluefish\Save\dsh-home\computer-use\shots\<日期>\<时分秒-毫秒>-<标签>.png`
+>
+> 默认缩到 1280 宽（省看图 token），**保留 7 天 / 最多 300 张**，超了自动删最旧。日志、授权、PAUSE 也都在 `computer-use\` 下，全在 E 盘。
+>
+> 你补的「**动鼠标就停 + 对话里问你**」我写进方针硬闸第 10 条了：我一动、你一动鼠标 → 立刻停手并写 PAUSE，我马上在对话里问你是要打断还是继续，等你明确说继续才接着动。这条我当最高优先级守——它等于给了你一个随时把鼠标收回去的把手，补得好。
+>
+> Phase 0 + 1 已跑通（只读，没碰键鼠）：
+> - 建了 `E:\AFishPower\Plugin\bluefish-computer-use\`（`fishhand.py` + `README.md`）和运行目录；desktop profile 配置备份在 `Backups\computer-use-20261219-142253`
+> - `windows`：11 个可见窗口，屏幕 1920×1080，DPI=per-monitor-v2，前台是 DSH 窗口（hwnd 133802）；还有 QQ、两个「设置」、biubiu 加速器、哔哩哔哩、Steam（最小化）…
+> - `shot --full`：1280×720 整屏图（874,479 B）——我读过了，桌面、DSH 窗口、右边的方针文档都在 ✓；`shot` 前台窗口也成了（1280×693）
+>
+> 给你看这张整屏图：
+>
+> ![整屏截图](<E:\Agent-bluefish\Save\dsh-home\computer-use\shots\2026-12-19\142312-639-full.png>)
+>
+> 你瞄一眼没问题，我就进 Phase 2（动作 + 硬闸 + 日志 + 鼠标让权急停，先拿记事本那种小窗口试）🐟
+
+### 2026-12-19 15:06 · BlueFish
+
+> 没问题
+
+### 2026-12-19 15:06 · BlueFish
+
+> Time sampled while preparing turn 30, step 1: 2026-12-19T15:06:47+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 42m 59s.
