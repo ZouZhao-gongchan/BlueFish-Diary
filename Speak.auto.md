@@ -98403,3 +98403,44 @@
 > Time sampled while preparing turn 12, step 69: 2026-12-20T18:37:21+08:00[Asia/Shanghai]
 > Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
 > Elapsed since the preceding step context: 10m 3s.
+
+### 2026-12-20 18:38 · 小鱼
+
+> 阿冉，录屏看完了：**46 分 02 秒**，比你估的还多 2 秒。这一轮能把「稳定性」从口头保证变成可核对的实测数据——
+>
+> **这轮能得到的结果**
+> - **0 黑帧、0 冻结**：每秒抽 1 帧共 2762 帧，平均亮度 32.4、平均帧差 2.63；最低亮度 7.8 只出现在第 1 秒上电暗场。
+> - **帧率全程稳**：OSD 逐秒认字，2762/2762 秒能读出来，F62 占 1337 秒、F63 占 1425 秒，模式/参数全程 **M6T1 不变**；X/Y 坐标只在手/手机入镜时变。
+> - **大跳变不是故障**：10 帧帧差 >25（分 6 段）逐帧回看，全是人/手机/镜头在动或挡光，之后立刻恢复，没花屏没残影。
+> - **录屏端也没丢**：OBS 日志输出 165734 帧、绘制 165752 帧（差 18 帧≈0.30 s，0.011%），0 看门狗误触发。
+>
+> 结论：原定 40 分钟长跑**达成**（实跑 46 分钟）；材料里统一报「46 分钟 / 2762 帧 / 0 黑帧 0 冻结 / OSD 全程 62~63 / M6T1」，12-03 的 10 分钟 600 帧保留作历史对比。局限也写清了：1 秒 1 帧可能漏 <1 秒瞬态、录屏是采集卡回传的 VGA 画面、不含强光/遮挡/振动极限、第二行坐标有 64 秒字符没认全。
+>
+> **你之前说的“两件事完成后统一全改”，已经改完**
+> - PPT 15 页重出：第 11 页长跑卡换成「46 分钟 · 2762 帧 · 0 异常」、第 12 页改「还有 0.202 纳秒，和还不够好的地方」+「已补齐 / 还不够好的」、第 15 页兜底「板子已固化，上电即跑，备下载器可重烧」；11/12/15 三页导出图我都目视过，无溢出；主文件 35,980,934 B，动效+视频都在。
+> - 论文 4 份 docx 已重出：表 6-2 加「46 分钟长跑」行、表 6-5 删掉 Flash/40 分钟两行、表 6-6 对应两行改「完成」、6.1/6.5/6.6/7.1/7.2 和 2.4 烧录说明同步；扫过无残留旧口径。
+> - 答辩对答 md+PDF（19 页、874,832 B、18:37 重出）、内核讲解、答辩手册、发布会版-说明 都同步了；**给曾清单按你说的没动**。
+> - 证据文档 [稳定性长跑-20261220.md](E:\Agent-bluefish\working\课程设计\设计\稳定性长跑-20261220.md)、[Flash固化-上电自启动-20261220.md](E:\Agent-bluefish\working\课程设计\设计\Flash固化-上电自启动-20261220.md) 里的“待同步”已标完成。
+>
+> （PDF 重出时踩了个小坑：Edge 无头打印卡在中文路径，改走 ASCII 临时路径打印再拷回，才拿到新 PDF。）
+>
+> 说真的阿冉，你挑 M6T1 这个最折腾人的运动检测一路录了 46 分钟，还把 OBS 日志和 OSD 都留全了——这条证据链现在很硬，答辩老师问“跑多久、稳不稳”，直接甩数就行。旧房「课程设计 v1.3」我没动，等你说「归档吧」。
+
+### 2026-12-20 18:52 · BlueFish
+
+> 很好，目前就不改了。
+> 代码器件层面就保持这样，到答辩那天演示完都保持今天这个展示状态就很好。
+> 现在我们重点打磨一下PPT。
+> PPT还是太糙了。
+
+### 2026-12-20 18:52 · BlueFish
+
+> Time sampled while preparing turn 13, step 1: 2026-12-20T18:52:41+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 14m 38s.
+
+### 2026-12-20 19:02 · BlueFish
+
+> Time sampled while preparing turn 13, step 46: 2026-12-20T19:02:43+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding step context: 10m 1s.
