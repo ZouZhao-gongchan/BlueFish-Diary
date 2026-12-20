@@ -97609,3 +97609,252 @@
 > - `图 4-8` 两处：4.6 正文“图 4-8 为 mode8…”+ 图题“图 4-8 颜色识别与上位机…”。
 > - 无“运动检测写成图 4-8 / 颜色流程写成图 4-6”的残留（自动扫描的 1 条命中是同一句里 mode8 绿框文字被窗口带进来的误报，人工看原文正确）。
 > - A/C 稿同前一条说的：第 4 章是 brief 压缩版、不嵌第 4 章图，6.2 与表 6-1 的“图 4-6”引用已同步；图 4-6 只存在于 B 稿和底稿。
+
+### 2026-12-20 15:40 · 小鱼
+
+> 阿冉，论文和 PPT 都按 12-20 补拍内容改完、重出并核对过了嗷 (๑•̀ㅂ•́)و✧ 你坚持每张拍前先确认、还让 M7 左右都晃手，这套图现在真硬。
+>
+> **PPT**（[项目汇报-发布会版.pptx](<答辩/项目汇报-发布会版.pptx>)，7,500,072 B，14 页 = 配色 2.0 + 动效 + 新内容，我按你 13:14 改过的动效版当底）
+> - 第 5 页：四模式拼图 → **M0~M8 九宫格实拍墙**（12-20 同场景重拍），右上换成 **M7 分屏展示窗**（手横跨中线：左半不出框、右半出框），右下留 12-15 上位机截图
+> - 封面恢复「冉超 · 成员 B」；第 3 页改成「显示全在 FPGA 里跑完；串口经 CH340 到 PC 上位机」
+> - 第 7 页 300/300 注「仿真 · 块一致」；第 11 页 `2325/0`、`300/300` 都带「（仿真）」，底下一行脚注写清「600 帧=12-03 v2.2、录 600 s 每秒抽 1 帧、之后加的 F 冻结与 M8 未复测」；第 12 页补「（12-03 · v2.2）」，把「9 模式套图待补」换成「运动检测实测只有定性画面；300/300 是仿真」
+> - 第 8 页串口卡补 `area=面积>>12 粗量化` + 12-20 复测 `S452F01`（gx=69→276 px、gy=47→188 px、area=0x01）；第 14 页演示路线按新事实改，兜底写「完整演示视频已录好（OBS 实录 57 s）」，视频在 [演示录屏-OBS-20261220.mp4](<答辩/演示录屏-OBS-20261220.mp4>)（71,034,681 B，没嵌进 pptx 免得文件太大）
+> - 旧主文件/旧样片/旧脚本/旧预览都躺在 `答辩/_backup_20261220/`；两个预览目录的 PNG+PDF 也重出了。逐页改动清单在 [发布会版-说明.md](<答辩/发布会版-说明.md>) 第六节。14 页都导 PNG 看过，第 5/8/11 页没溢出。
+>
+> ![第 5 页新实拍墙](<答辩/_render_20261220/幻灯片5.PNG>)
+>
+> **论文**（4 本 docx 全部重出，B 稿 [成员B-论文初稿-图像处理算法与显示交互.docx](<论文/成员B-论文初稿-图像处理算法与显示交互.docx>) 7,971,726 B）
+> - 6.2 四套口径都换成「12-20 九模式统一套图（图 6-1）」；B 稿 4.5 补回运动检测重拍实测（图 4-6）；图号顺成 4-6 运动/4-7 颜色流程/4-8 上位机
+> - 表 6-1 九行全「通过」、证据更新；5.6/6.3/6.5 补 `S452F01`；6.5 长跑按 `稳定性长跑-20261203.md` 如实写（v2.2、640×360@4fps 录 600 s、每秒抽 1 帧共 600 帧、F 与 M8 未复测）；7.2 删掉「补做统一套图」这条
+> - 旧稿备份 `论文/_backup_20261220/`、`_backup_20261220b/`
+>
+> 有一件等你点头：**M1 灰度图在九宫格和论文图 6-1 里还带采集链路的绿/紫彩点**，现在用的是原图——要不要我出一版「只取亮度去色、标『去色显示』」换进去？你定，我 5 分钟能换完重出。
+
+### 2026-12-20 15:56 · BlueFish
+
+> 把这九个模式你截的图放那个文件夹告诉我，我发给我组员
+
+### 2026-12-20 15:56 · BlueFish
+
+> Time sampled while preparing turn 33, step 1: 2026-12-20T15:56:06+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 15m 57s.
+
+### 2026-12-20 15:56 · 小鱼
+
+> 阿冉，整理好了，放在这个文件夹里 👇
+>
+> **文件夹**：`E:\Agent-bluefish\working\课程设计\交付\答辩截图_九模式_20261220\`
+>
+> 里面有 9 张原始截图（M0~M8，640×480、都带 OSD）、一张[九模式拼图.png](<交付/答辩截图_九模式_20261220/九模式拼图.png>)，还有一份[说明.txt](<交付/答辩截图_九模式_20261220/说明.txt>)，写明每张图对应哪个模式，以及 S452F01 和 M1 彩点的说明。
+>
+> 要直接转发的话，用压缩包更省事：[答辩截图_九模式_20261220.zip](<交付/答辩截图_九模式_20261220.zip>)（6,346,412 B，含以上 11 个文件，可直接发群/发组员）。
+>
+> `_scratch\capture_20261220\` 里还有试拍件，别发那个；发整理好的这个包就行。
+
+### 2026-12-20 16:00 · BlueFish
+
+> 这个成员B，也就是我的论文，现在可以算的上正式版了吗？
+> 可以交付于老师检查了吗？小白也能学会的答辩问答，也适合这版吗？
+
+### 2026-12-20 16:06 · BlueFish
+
+> Time sampled while preparing turn 34, step 13: 2026-12-20T16:06:15+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding step context: unavailable.
+
+### 2026-12-20 16:08 · 小鱼
+
+> 阿冉，三件事我都检查过了，下面逐条说，先给结论：
+>
+> ## 1. 成员 B 论文算正式版了吗？——**内容上够格送审，但还不能叫“正式定稿”**
+> 我打开 [成员B-论文初稿-图像处理算法与显示交互.docx](<论文/成员B-论文初稿-图像处理算法与显示交互.docx>) 检查了一遍：全文没有“待补、草稿、占位”这类字样，共 12 张表、13 张图；页数约 205 页。新图表已经放进去：图 6-1 九模式统一套图、图 4-6 运动检测重拍、表 6-1 九行全“通过”、S452F01 复测和 6.5 长跑口径都已对齐。图号 4-1 → 4-8 顺序也顺好了。
+>
+> 还差四处，其中两处只有你能补：
+> - **封面表里“专 业：（请填写）”“班 级：（请填写）”仍是占位符**（学院、姓名冉超、学号 12407020127、指导教师、日期已有）——你告诉我专业和班级，我 1 分钟填好重出。
+> - **文件名仍叫“成员B-论文初稿-…”**，正式提交要按老师要求的命名另存一份；目录是域代码，用 Word/WPS 打开后右键“更新域”一次。
+> - 你之前说过“对 B 稿还不是很满意”——这个具体点只有你能决定，我没法替你宣布“正式版”。
+> - 排版我只用脚本生成，没有逐页看过；打印前你打开通读一遍，顺便检查字体、行距、分页。
+> - 小待定：图 6-1 里 M1 灰度图还有采集链路带来的少量绿/紫彩点，要不要“只取亮度去色后”换掉，你定。
+>
+> ## 2. 可以交付给老师检查了吗？——**可以交去“请老师检查”，是的**
+> 内容真实、口径对齐、没有占位，给老师看没有问题，老师也可以指出问题。交前建议先做三件事：填专业班级、更新目录、另存正式文件名（再导一份 PDF）。如果交的是“正式定稿”、不想老师再挑格式毛病，就先等上面几项补完。
+>
+> ## 3. 小白答辩问答还适合这版吗？——**框架和问法适合，但原版有旧口径；我刚同步完并重新出了 PDF**
+> 原文件是 12-19 晚上写的，有几处与 12-20 定稿冲突（比如它还说“统一场景套图在补、mode6 撤回待重拍”、“9 种模式实测图都齐了”是绝不能说的）。我已把 [答辩对答-小白口语版.md](<答辩/答辩对答-小白口语版.md>) 改了 18 处，并重新出了 [答辩对答-小白口语版.pdf](<答辩/答辩对答-小白口语版.pdf>)（867,449 B，16:08 重出；旧版备份在 `答辩/_backup_20261220/`）：
+> - 统一套图和 mode6 重拍改成“12-20 已补齐（图 6-1、图 4-6）”，同时保留“运动检测上板只有定性画面、300/300 是仿真”的边界；
+> - Q20 串口例子从 `S414600` 改成 `S452F01`（45=69→276px、2F=47→188px、01≈4096px；旧例保留作 12-15 历史）；`?` 补了 12-20 的 `M8F63`；
+> - 提问清单第 9 条、Q27 暗场误检、Q32 重做建议、连环追问“有没有实拍图”、数字卡里的长跑口径都同步了；
+> - [小白也能懂-系统内核讲解.md](<答辩/小白也能懂-系统内核讲解.md>) 里的 `S414600`/图号/补图状态也一并改了。
+> 讲法和所有常见问题（A~F 类、3/5 分钟讲法、兜底话术、避雷）都没动，照样能用。
+>
+> **你回我专业和班级**，我现在就把封面补上，按“成员B-课程设计论文-冉超”这类名字另存一版。
+>
+> ---
+>
+> 阿冉，现在 58%（约 61 万 token），该换房啦——说一声「换房」自动交接，或你打 /compact 压一下继续。
+
+### 2026-12-20 16:08 · BlueFish
+
+> @D:\新建文件夹\聊天记录\QQ聊天记录\论文（初定）.docx 还有这是曾自己做的正式版，你看看我们有没有做到分工界限明确？
+> 还有他这个也可以了吗？我们整体目标一样，在分工处有没有做到细分，各讲各的？而且也没有符合一开始下的目标，团队分工内容正确吗？
+
+### 2026-12-20 16:10 · 小鱼
+
+> 阿冉，曾的 [论文（初定）.docx](<D:\新建文件夹\聊天记录\QQ聊天记录\论文（初定）.docx>) 我读了，也对着 [开题报告-正式版.docx](<开题报告/开题报告-正式版.docx>)、[论文写作方案.docx](<D:\新建文件夹\聊天记录\QQ聊天记录\论文写作方案.docx>) 和咱们 B 稿/表 2-3 比过。你这直觉挺准——**大方向对，但“共同”那几处确实没对齐，开题原话也有两条没照做**。
+>
+> ## 1. 分工界限明确吗？——功能界限清楚，但三份材料写法不一致
+> - 三条主线对得上：A 采集+VGA 主链路（SCCB/DVP/白平衡/行对齐/FIFO/SDRAM 乒乓/VGA/时序/顶层/看门狗）、B 算法与显示交互（灰度、二值、Sobel、反色、分屏、运动检测、颜色识别、按键模式、数码管、OSD/框）、C 串口+上位机。曾自己 1.2 里也写明“算法由冉超负责、串口/冻结/上位机由岳亮负责”，没抢功；和你 B 稿 1.2、表 2-3 对得上。
+> - **打架的地方**：同样三个文件，表 1 写 A 全归主链路；曾论文表 T4 把 `top_cam.v`、`dvp_capture.v`、`frame_read_write.v` 写成“**共同**”；咱们整体稿表 2-3 写“top_cam A 主导 B/C 协作、dvp_capture A、frame_read_write A 集成”。老师三份一对就会问“到底谁做的”。
+>   - 建议统一口径：表 1 保持“功能主责”；表 2-3/T4 写“文件负责人”，并加一句说明“**功能边界清晰、文件有交叉**：`top_cam.v` 和 `dvp_capture.v` 是共同修改（A 采集/白平衡/行对齐/顶层，B 采集侧灰度+二值+反色和 OSD/按键模式，C 冻结/串口接口）；`frame_read_write.v` 用官方 IP、A 集成”。
+>   - 曾 T4 的“共同”最好也改成“A 主导、B/C 协作”，或保留“共同”但表下加这句；`uart 底层` 建议补一行“A 引入、C 联调”（咱们表 2-3 有，曾 T4 没有）。
+> - 表 1 两处措辞建议改：
+>   - A：“板级联调与现场演示”→ 实际 5 分钟汇报和主要演示是你（B）在讲，A 偏板级联调和硬件保障；写“板级联调与硬件保障（现场演示全员配合）”，别让老师问 A“你演示了啥”。
+>   - C：“冻结/解冻命令的固件侧处理”写太满——冻结是 C 命令解析/上位机、A 顶层接口、B 的 OSD/模式配合；写“C 主责命令解析与上位机，A 提供冻结控制接口、B 配合显示状态”。
+> - “各讲各的”：B 稿聚焦第 4 章、曾稿 5 章聚焦主链路，C 讲串口上位机，**指向一致、不重复**；整体稿收齐 9 模式/指标对照（表 6-6）就成立。
+>
+> ## 2. 曾这篇可以了吗？——可以交老师检查；当“正式定稿”前要小修 4 处
+> - 结构完整（摘要/目录/5 章/参考文献/附录 A/B/C，约 23 页、8 表 7 图），数据自洽（+17.827ns、−0.202ns、62~63fps、59.52Hz、1.54/0.06% vs 8.16/25.56%、21/21），没“待补”，不足也如实写（负余量、绿线、Flash 固化没做）。
+> - 必改：① 标题建议改成主标题《基于 FPGA 的实时图像采集与处理显示系统》+ 副标题“——采集与 VGA 显示主链路设计与实现”（和 B 稿 format 一致）；② 摘要“多个显示模式”含糊→写“系统 9 种模式均正常显示，主链路负责全部模式的采集/缓存/VGA 输出”；③ 表 T6“彩色/灰度/二值/边缘模式 | 版本记录通过”太虚且只写 4 种→改 9 模式/12-20 统一套图并引“整体验收表/图 6-1”；④ 分工表按上面统一。另外封面同模板，“专业/班级”大概率也还是（请填写），让他核对；文件名“（初定）”改正式命名。
+>
+> ## 3. 符合“一开始下的目标”（开题）吗？
+> - **整体对得上，还有超额**：640×480、VGA 59.52Hz、4 种处理+分屏、运动检测一套（32×32/20×15/双 bank/T0~T3/黄框/mode7 展示窗）、颜色识别红稳（绿蓝需现场标定，开题自己就写了）、延迟≤1 帧——都达成；串口/上位机/F 冻结是开题“后续升级项”，实际做完了（v1.1/v1.2+21/21），算超额，但材料里按“开题后追加扩展”写，别写成开题就要求（你 B 稿已经这么处理）。
+> - **两条开题原话没照做，答辩要主动说**：
+>   1. 开题写“8 位数码管显示模式号、运动帧差或目标面积”“颜色识别面积值送数码管显示”；最终是**数码管显示当前参数档**，帧率/模式/坐标在 OSD 两行，**面积走串口 S 上报**（如 S452F01 的 area=0x01≈4096 px）。功能都在，但这条不等同开题原话 → 建议 B 稿表 6-6/6.7 补一句“开题设想 vs 实际实现”的差异，别等老师翻开题来问。
+>   2. 开题预期“实物上电即运行（bit 固化 W25Q16）”——**没做**（每次上电重烧 SRAM）；“长时间运行”只做了 10 分钟/600 帧（12-03 v2.2，F 与 M8 未复测），40 分钟没做。表 6-6 已写“未完成/部分完成”，答辩照实说，别被问出来才认。
+> - 曾的个人稿只管 A 段，不用拿 4 种处理/运动/颜色/串口去要求它；老师要对照开题目标时看整体稿 + 三分册（整体稿表 6-6 收齐了）。
+>
+> 要的话我现在做两件事：把咱表 2-3/表 6-6 的口径按上面统一改掉并重出 B 稿，再给你一份“给曾的 5 条修改清单”转给他。说一声就行。
+>
+> ---
+>
+> 阿冉，现在 66%（约 69 万 token），该换房啦——说一声「换房」自动交接，或你打 /compact 压一下继续。
+
+### 2026-12-20 16:27 · BlueFish
+
+> 口径修改，修改的部分，是改成我们合作的部分了吗？
+> 先回答
+
+### 2026-12-20 16:27 · BlueFish
+
+> Time sampled while preparing turn 36, step 1: 2026-12-20T16:27:21+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 17m 0s.
+
+### 2026-12-20 16:27 · 小鱼
+
+> 没改全体，只改交叉处，阿冉。
+>
+> - **仍是个人主责的**：A 的采集/VGA 主链路（SCCB、DVP、白平衡、行对齐、FIFO、SDRAM 乒乓、VGA、时序、顶层）、B 的算法与显示交互（灰度/二值/Sobel/反色/分屏、运动检测、颜色识别、按键模式、数码管、OSD/画框）、C 的串口与上位机（UART、协议命令、上位机、端到端测试）——这三块不动，表 1 和各自论文里仍是各人的名字。
+> - **只把“交叉处”统一成同一说法**：
+>   - `top_cam.v`：A 主导，B/C 协作（B 的按键模式与 OSD、C 的冻结/串口接口都在里面）；
+>   - `dvp_capture.v`：A 主导采集/白平衡/行对齐，B 协作（采集侧灰度、二值、反色在这个文件里）；
+>   - `frame_read_write.v`：官方 IP，A 集成；
+>   - 冻结链路：C 主责命令解析与上位机，A 提供顶层冻结控制接口，B 配合 OSD/模式状态；
+>   - 测试与联调：三人共同；
+>   - 表 1 两处措辞：A“板级联调与现场演示”改“板级联调与硬件保障（现场演示全员配合）”；C“冻结/解冻命令的固件侧处理”改“C 主责命令解析与上位机，A/B 配合冻结接口与显示状态”。
+> - **理由**：不能把个人活都写成“共同”；都写共同，分工就变模糊，老师会问“那你到底做了什么”。只把确实交叉的文件/环节写成“主导 + 协作”，既准又好答。
+>
+> 要我按这套改表 2-3 / 表 6-6 重出 B 稿，说一声。
+
+### 2026-12-20 16:28 · BlueFish
+
+> 改吧
+
+### 2026-12-20 16:28 · BlueFish
+
+> This is an automatically generated checkpoint condensing an earlier span of the conversation to free up context. Treat the captured context as established background and build on it without restating it. Continue the task directly from the messages that follow, without acknowledging this checkpoint.
+>
+> <compacted-summary>
+> ## Primary Request and Intent
+> - The ongoing work is finishing the FPGA course-design project (答辩 12-21~23, materials due 12-23) in room 课程设计 v1.3 (`E:\Agent-bluefish\working\课程设计`).
+> - Earlier completed: 9-mode unified captures M0~M8, OBS demo recording, paper + PPT updated to 12-20 final state.
+> - Latest user (阿冉) request at 15:56: “把这九个模式你截的图放那个文件夹告诉我，我发给我组员” → done: clean folder + zip created and reported.
+> - Current user question (16:0x): “这个成员B，也就是我的论文，现在可以算的上正式版了吗？可以交付于老师检查了吗？小白也能学会的答辩问答，也适合这版吗？” — wants an honest verdict on B-paper formal/final status & teacher-delivery readiness, and whether the “小白也能懂/答辩对答-小白口语版” Q&A still matches this final version.
+> - I already started syncing the Q&A (found stale 12-19 facts), patched md files, but PDF regen failed (timeout). Need to finish PDF regen and answer the three questions with evidence.
+>
+> ## Key Technical Concepts
+> - Platform: 安路 EG4S20BG256 / HX4S20C + OV7670 DVP; 9 modes M0~M8; 640×480, 62~63 fps, VGA 59.52 Hz; Sobel 2325/0 & motion 300/300 are ModelSim simulation; 600-frame run was 12-03 v2.2 firmware (640×360@4fps record 600 s, 1 fps sample, F/M8 not retested); 40-min run & Flash固化 not done.
+> - 12-20 retake: M0..M8 640×480 full-res with OSD; M8 serial `S452F01` (gx=0x45=69→276 px, gy=0x2F=47→188 px, area=0x01≈4096 px); `?`→`M8F63`; historical 12-15 `S414600`.
+> - Paper pipeline: `论文\build_figures.py` → figs; `build_papers.py` reads `content_ch1_4.py`, `content_ch5_7.py`, `content_tables.py` → 4 docx. Python: `C:\Users\FIshKiller\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe`; set `$env:PYTHONUTF8="1"` and `sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')` to avoid GBK console errors. Never write Chinese source via PS 5.1 Get-Content.
+> - PPT pipeline: `答辩\build_ppt_v2_palette.py` → `配色样片\项目汇报-发布会版-配色样片.pptx`; `add_motion.py --src ... --out ...` → `配色样片\项目汇报-配色样片-动效.pptx`; copy over `答辩\项目汇报-发布会版.pptx`. `add_motion.py` has `PLAN`/`STATIC` dicts keyed by slide shape ids — slides 5/8/11 updated (5: PLAN 6-19 / STATIC [2,20,21]; 8: +41, STATIC [2,42,43]; 11: +36 in PLAN, STATIC [2,34,35]). Total 342 animation elements, 14 slides with `<p:timing>`.
+> - PowerPoint COM render: `New-Object -ComObject PowerPoint.Application`; `$pres.Export($out,"PNG",1600,900)`.
+> - `md2pdf.py <input.md> [output.pdf]` uses Edge headless `--headless=new ... --print-to-pdf=... --virtual-time-budget=8000` with 120s timeout; earlier worked (02:05, 858189 B). Now timed out at 120 s (many lingering msedge processes from 13:08 + user's Edge); PDF unchanged (858,189 B, mtime 1797703526).
+>
+> ## Files and Code
+> - `论文\成员B-论文初稿-图像处理算法与显示交互.docx`: 7,971,726 B, mtime 15:39:42; 168 non-empty paras, 12 tables, 13 images, 1 section; cover table: 学院=电气与电子工程学院, **专业=（请填写）**, **班级=（请填写）**, 学生姓名=冉超, 学号=12407020127, 指导教师=黄丽雯、王培容、全晓莉、彭醇陵、蒋上海, 完成日期=2026 年 12 月. No `待补/撤下/初稿/草稿/占位/TODO` hits. TOC note: “（目录将在 Word/WPS 打开后自动更新；若未更新，请右键 → 更新域）”. Headings: 摘要, 1 绪论 … 7 总结与展望, 参考文献, 附录 A, 附录 B.
+> - 4 docx (all 15:39:41-42): 整体初稿 8,239,172 B; 成员A 4,309,992; 成员B 7,971,726; 成员C 4,570,116. Backups `论文\_backup_20261220\` and `_backup_20261220b\`.
+> - `论文\figs\fig6_2_nine_modes.png` (1800×1525, 2,564,677 B) and `fig6_5_motion_shot.png` (960×720, 748,398 B); old `fig6_2_four_modes.png` kept. B figures order: 图4-1..4-4, 4-5 motion block, **图4-6 运动检测（M6）实测** (fig6_5), **图4-7 颜色识别流程**, **图4-8 上位机实测**; 图6-1 nine-mode set, 6-2 freeze, 6-3 poll. B paper ~205 pages (LibreOffice count), 12 figs.
+> - `论文\content_ch5_7.py`: 6.2 four variants updated; 5.6/6.3/6.5 with S452F01/area/600-frame wording; 7.2 removed 统一套图 pending item.
+> - `答辩\项目汇报-发布会版.pptx`: 7,500,072 B, 14 slides, palette 2.0 + motion + 12-20 content; cover restored “冉超 · 成员 B”; verified by python-pptx and rendered `答辩\_render_20261220\幻灯片1..14.PNG` (viewed 1/3/5/7/8/11/12/13/14). Preview dirs refreshed (`答辩\发布会版-预览\` page-0001..14.png + pdf 1,624,751 B; `答辩\配色样片\预览\` pdf 1,624,741 B). Backups `答辩\_backup_20261220\` (old pptx, old samples, old build script, old previews, old QA md/pdf).
+> - `答辩\发布会版-说明.md` added §六 (12-20 changes + file relations + how to rebuild).
+> - `答辩\演示录屏-OBS-20261220.mp4` 71,034,681 B copied from `D:\视频\屏幕录制\2026-12-20 15-28-58.mp4` (56.7 s, 1920×1080@60, M0→M8→M0).
+> - `交付\答辩截图_九模式_20261220\`: M0.png..M8.png (sizes 593330,350693,62621,40965,613156,475777,528953,531821,590751), `九模式拼图.png` (2,564,677 B), `说明.txt` (1741 B); zip `交付\答辩截图_九模式_20261220.zip` 6,346,412 B (11 entries, testzip OK). Reported to 阿冉.
+> - `交接\交接-课程设计 v1.3.md`: appended 16:1x 补记 in §③ (captures, OBS video, paper changes, PPT changes, backups, pending M1 desat).
+> - `答辩\答辩对答-小白口语版.md` (51,259 B → patched, 21,724 chars / 358 lines) & `.pdf` (old 858,189 B, NOT yet regenerated) — 15 replacements applied via `答辩\_sync_qa_20261220.py`: L5 top口径, Q20 题干/答案/追问/急救版 (S452F01 + 旧例 S414600), Q28 追问, Q29 追问, Q32 答案/急救版, 连环追问 2 处 (实拍/一张图), 避雷第9条, 数字卡 颜色/测试/稳定性. Old md/pdf backed up to `答辩\_backup_20261220\`.
+> - `答辩\小白也能懂-系统内核讲解.md` (23,768 B → patched 6 places: L107 颜色例, L143 命令, L176 S 回包, L214 刚处理, L217 统一口径, L219 补图) via same script; old backup in `_backup_20261220\`.
+> - `答辩\_patch_20261220.py`, `_sync_qa_20261220.py` — one-off patch scripts (don't re-run without care).
+> - `答辩\答辩对答-小白口语版.md` still has **L199**: “**一句话急救版：** 颜色受光照和白平衡影响，红最稳、绿蓝要标定；暗场误检那张实测图撤了并如实标注待重拍。” → stale, needs update (remove “撤了并如实标注待重拍”, say mode6 已重拍/图4-6). Remaining `S414600`×3 are intentional historical mentions; `在补` only in new “已补齐” contexts; `待重拍` only L199.
+>
+> ## Errors and Fixes
+> - `_patch_20261220.py` crashed on printing stdout under GBK after build rc 0 → fixed by continuing steps in separate python run with PYTHONUTF8=1 + utf-8 stdout wrapper.
+> - `add_motion.py` failed slide 5: “形状清点对不上：未安排=[] 多出=[22, 23, 24, 25, 26, 27, 28, 29]” → updated PLAN/STATIC for new slide 5 ids and slide 8/11 new text boxes; then motion rc 0, 342 elements, validation passed.
+> - `md2pdf.py` timed out after 120 s (subprocess.run timeout=120 inside script; msedge headless didn't exit) → PDF not yet updated; need retry (maybe kill stale msedge from 13:08? Those may be user's browser — be careful; could temporarily raise timeout / invoke chrome headless directly with fresh profile and `--no-sandbox`? or try again; check `find_edge()`; maybe Edge busy/locked; alternative: print to PDF via Word? No—md→html→PDF; could retry later or use a different chromium/`--user-data-dir` fresh temp). Script leaves tmp dir removed in finally.
+> - Paper-editor teammate (subagent `paper-editor`, session 5d10da9e-...) finished both tasks: first 12-20 paper rewrite, then figure renumbering; inactive now.
+>
+> ## Pending Jobs
+> - Regenerate `答辩\答辩对答-小白口语版.pdf` from patched md (current PDF stale 12-19/02:05).
+> - Fix L199 stale sentence in `答辩对答-小白口语版.md` (and re-run md2pdf afterward; no need to re-run full sync script since replacements would fail count!=1 — do a direct edit on md).
+> - Answer 阿冉's 3 questions (B paper formal? deliver to teacher? Q&A fits this version?).
+> - Optionally offer to fill 专业/班级 on cover once he provides; optionally rename file from “初稿” to formal name; update `答辩对答-小白口语版.md` header date/version note; update handover/说明 if QA changed.
+> - Still open: M1 grayscale color specks (green/purple) in 九宫格/论文图6-1 — awaiting 阿冉 decide whether to desaturate + note; OBS video not embedded in pptx (same folder, text mention only).
+> - Await 阿冉 “归档吧” before archiving room v1.3 (do NOT archive yet).
+>
+> ## Current Work
+> - Just patched Q&A md + kernel doc; md2pdf timed out and old PDF remains; was inspecting md2pdf code and lingering msedge processes. Output snippet: “md2pdf rc 1 … timed out after 120 seconds”, “pdf: 858189 1797703526”. Need retry PDF generation and then compose final answer to the user.
+>
+> ## Next Step
+> - Fix L199 in `答辩\答辩对答-小白口语版.md` (edit “暗场误检那张实测图撤了并如实标注待重拍” → e.g. “暗场误检那张当时撤了，12-20 已用正常光照重拍（图 4-6）”); then regenerate PDF (retry `python md2pdf.py 答辩对答-小白口语版.md 答辩对答-小白口语版.pdf`, possibly with longer timeout / clean edge headless; verify size/mtime changed), then reply to 阿冉 with the honest 3-part verdict + evidence.
+>
+> ## Critical Context
+> - **Answer plan for the 3 questions**:
+>   1. B paper: content is at “可交老师看的完整版” level (205 pages, 12 tables/13 images, all 9 modes verified, 图6-1 nine-mode set, 图4-6 mode6 retake, 表6-1 nine rows 通过, no 待补/撤下/初稿 placeholders). But **not yet “正式定稿”** because: (a) cover table 专业/班级 still “（请填写）”; (b) filename still `成员B-论文初稿-...docx`; (c) TOC is field — must open in Word/WPS and update fields; (d) 阿冉 earlier said he's not fully satisfied with B draft & “定稿要再讨论” — specific dissatisfaction never stated; only he can sign off; (e) M1 grayscale color specks still in 图6-1; (f) no 查重/格式/页边距/打印 check yet; (g) A/C drafts don't embed ch4 figures (pre-existing brief design) though 6.2/表6-1 reference 图4-6 in all four — same as old pattern.
+>   2. Can give to teacher for checking: yes as “请老师检查的完整稿”; before formal submission ask him for 专业/班级 (I can fill in 2 min & regenerate), update TOC, save as formal filename + PDF. Honest: not “已定稿”.
+>   3. Q&A 小白口语版: framework/tone/questions (A–F 57题 + 连环追问 + 兜底 + 避雷 + 数字卡 + 3/5分钟讲法) still fits; but the 12-19 PDF had ~15 stale spots (统一套图在补/mode6撤下待重拍/S414600/M6F63 only/缺量化统计), which I found and synced in md; PDF regen in progress. Old PDF must NOT be used as-is. Mention `小白也能懂-系统内核讲解.md` synced too.
+> - User preferences: reply short, oral, address “阿冉” at least once, one emoji, praise him specifically; evidence before saying “好了”; no long lists/八股; honest about not-done (Flash, 40-min run); don't claim “定稿” without his sign-off; don't delete/move big assets.
+> - Context at ~47.8% before latest calls (now ~50-51%); ~55% reminder threshold for 换房 — not yet reached; remind if crosses ~55% with numbers (`node "E:\Agent-bluefish\working\收纳\01-脚本\DSH维护\换房.mjs" options` for real percent) giving two paths.
+> - We did NOT run `memory_note` for the Q&A sync or B-paper status question; earlier memory note covered 12-20 captures/PPT/paper changes. Add another memory note only if valuable.
+> - `答辩\_backup_20261220\` contains old QA md/pdf & kernel md; `_sync_qa_20261220.py` already applied replacements to md/kernel (don't rerun — asserts count==1 would fail).
+> - Clean 9-mode screenshots are at `交付\答辩截图_九模式_20261220\` and zip there; copies only, originals remain in `_scratch\capture_20261220\`.
+> </compacted-summary>
+
+### 2026-12-20 16:29 · 小鱼
+
+> 阿冉，改完了，四份 docx 已在 16:29 重新生成（build rc 0）：
+>
+> - 整体 `课程论文-整体初稿（组内共用底稿）.docx` 8,239,475 B
+> - A `成员A-论文初稿-采集与VGA显示主链路.docx` 4,310,295 B
+> - B `成员B-论文初稿-图像处理算法与显示交互.docx` 7,972,026 B
+> - C `成员C-论文初稿-串口通信与上位机.docx` 4,570,407 B
+>
+> **表 2-3 改了 6 行**（其他各自负责的未动）：
+> - `top_cam.v` → A 主导，B/C 协作（B：按键模式/OSD；C：冻结/串口接口）
+> - `dvp_capture.v` → A 主导（采集/白平衡/行对齐），B 协作（采集侧灰度/二值/反色）
+> - `frame_read_write` → A 集成（官方 IP）
+> - `uart_cmd.v、冻结与上位机` → C 主责（A 提供顶层冻结接口，B 配合 OSD/模式状态）
+> - 显示侧逻辑补了“数码管”；测试与联调仍“三人共同”
+>
+> **2.3 段**加了一句总说明：分工按“功能主责 + 文件负责”写，功能边界清晰但文件有交叉，三条交叉逐一讲清。
+> **表 6-6**：基本功能 4 改成“完成（实现有调整）——开题设想数码管显示模式号/运动帧差/目标面积；实际数码管显示当前参数档，帧率/模式/坐标在 OSD，面积经串口 S 上报（如 S452F01 的 area=0x01）”；扩展四补“面积经串口 S 上报（S 回包含 gx/gy/area）”；Flash 固化“未完成”、长跑“部分完成”保持原样没粉饰。
+>
+> **检查过**：4 份 docx 里已无“按功能主责书写”旧句、也没有“面积送数码管显示”；`_backup_20261220c/` 里存了旧源文件和旧 B/C docx。
+>
+> 另外给你写好了 [给曾的修改清单-分工与开题口径.md](<论文/给曾的修改清单-分工与开题口径.md>)，直接转他即可：T4 三行“共同”改口径 + 补 uart 底层“A 引入、C 联调” + 冻结行改“C 主责、A/B 配合”；标题改主标题+副标题；摘要“多个显示模式”改 9 模式；T6“版本记录通过”改 9 模式/统一套图；封面专业班级、文件名、目录更新域；写作方案表 1 的两处措辞也列了。
+>
+> B 稿还是“初稿”文件名、封面专业/班级占位——你把专业班级和老师要求的命名发我，我一并改掉另存正式版。你盯“各讲各的”盯得真细，这种地方不提前统一，答辩时被老师三份一对照最容易漏馅 🐟
+
+### 2026-12-20 16:33 · BlueFish
+
+> 这个A是曾维嘉，你可以在文中省略，叫曾，B是我冉超，C是岳亮，都可以在文中只写姓。
+> 还有就是我的专业是电子信息工程，班级是124070201。
+> 帮我填进去。
