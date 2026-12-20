@@ -64,3 +64,4 @@
 - 2026-12-20 阿里云百炼（学生券 ¥300）调用全 403 AccessDenied.Unpurchased = 百炼服务未开通（需主账号登录百炼控制台开通）；默认模型仍 deepseek-account/deepseek-flash。
 - 2026-12-20 晚：阿冉还清阿里云 0.08 欠款后，百炼 key 调 qwen4-35b-a3b、deepseek-v4.1-flash-1214 成功（200；MiniMax/MiniMax-M4 仍 400 product not activated）。DSH 调阿里云 400「developer is not one of [...]」根因：pi-ai 对自定义 baseURL 默认 supportsDeveloperRole=true，reasoning 模型的系统提示被发成 developer 角色；已在 desktop cordis.patch.yml 的 aliyun provider 加 compat.supportsDeveloperRole:false，并删掉 MiniMax/MiniMax-M4 模型（备份 cordis.patch.yml.bak-20261220-bailian-compat）。
 - 2026-12-20 晚：阿冉本人论文定名正式版 `E:\Agent-bluefish\working\课程设计\论文\成员B-论文-图像处理算法与显示交互-正式版.docx`（原“成员B-论文初稿-…”，只改名不改内容；content_tables.py、00-论文框架、答辩两份配套文档已同步）。
+- 2026-12-20 晚：换房 课程设计 v1.4 → v1.5（默认设置，同位置 E:\Agent-bluefish\working\课程设计），新房主要任务是特训阿冉的答辩能力（答辩 12-21~23，材料截止 12-23）。
