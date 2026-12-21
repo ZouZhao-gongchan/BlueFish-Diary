@@ -65,3 +65,4 @@
 - 2026-12-20 晚：阿冉还清阿里云 0.08 欠款后，百炼 key 调 qwen4-35b-a3b、deepseek-v4.1-flash-1214 成功（200；MiniMax/MiniMax-M4 仍 400 product not activated）。DSH 调阿里云 400「developer is not one of [...]」根因：pi-ai 对自定义 baseURL 默认 supportsDeveloperRole=true，reasoning 模型的系统提示被发成 developer 角色；已在 desktop cordis.patch.yml 的 aliyun provider 加 compat.supportsDeveloperRole:false，并删掉 MiniMax/MiniMax-M4 模型（备份 cordis.patch.yml.bak-20261220-bailian-compat）。
 - 2026-12-20 晚：阿冉本人论文定名正式版 `E:\Agent-bluefish\working\课程设计\论文\成员B-论文-图像处理算法与显示交互-正式版.docx`（原“成员B-论文初稿-…”，只改名不改内容；content_tables.py、00-论文框架、答辩两份配套文档已同步）。
 - 2026-12-20 晚：换房 课程设计 v1.4 → v1.5（默认设置，同位置 E:\Agent-bluefish\working\课程设计），新房主要任务是特训阿冉的答辩能力（答辩 12-21~23，材料截止 12-23）。
+- 2026-12-21：定时检查小鱼已换房到「定时检查小鱼 v0.2」（session-fb6919ac-ce64-4335-b06f-30163d922311，同目录 E:\Agent-bluefish\working\定时检查），旧房 session-77f521a8 已归档；四条定时（插件更新/周日体检/DSH 升级评估/语音巡检）已在新房重建。
