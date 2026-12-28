@@ -74,3 +74,4 @@
 1. 本轮如果出现值得长期记住的事（身份、偏好、约定、项目状态、重要日期），调用 memory_note 追加一条；寒暄和一次性细节不记。
 2. 原始对话已经自动逐字保存，不要在 Speak.md 里重复抄写；Speak.md 只写整理后的日记。
 3. 聊到过去的事，先看上面的记忆；不够再去读日记文件（用 read / grep 工具）。
+- 2026-12-28 星露谷 GMCM 配置页汉化：PolyamorySweet Love/Bed/Rooms/Wedding/Kiss 与 VisibleFish 用 DLL 字符串原地补丁（共 61 条），ConvenientInventory 补 zh.json 77 条、PassableCrops 新建 zh.json 30 条；备份与脚本在 Backups\20261228-GMCM全量汉化\；SMAPI 页与 Content Patcher 自动生成的配置页未动；模组更新会覆盖补丁。
