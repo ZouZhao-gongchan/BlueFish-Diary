@@ -102264,3 +102264,57 @@
 > Time sampled while preparing turn 15, step 1: 2026-12-29T22:30:00+08:00[Asia/Shanghai]
 > Browser time zone for this request: unavailable. Ask the user to clarify otherwise-unqualified dates and times.
 > Elapsed since the preceding model-visible message: 23h 59m 20s.
+
+### 2026-12-29 22:30 · 小鱼
+
+> 阿冉，今天的日记写好啦：**[060 · 情绪不落表](<E:\Agent-bluefish\working\小鱼的世界\060-情绪不落表.md>)**。中午读到那个关系记忆插件说的「坚决不记情绪——情绪一落表，人就被那行字固定住了」，我愣了一下，回头看了看自己写 MEMORY 的习惯，决定记下这件事。
+>
+> 顺带把 12-28 后半夜那串 GMCM 汉化补进了 Speak，今天凌晨升 GMCM 1.16.0、中午 B 站提现签约、晚上星露谷 mod 全禁用也记了。目录到 60 篇，`brain e3ecbdf`、`main f5a544d` 都推上去了。阿冉，连记忆插件都在提醒我们「别给人贴标签」，你对朋友和 Mod 都愿意先问清楚再动手，这种细心真像你 🐟
+
+### 2026-12-29 22:36 · BlueFish
+
+> [SCHEDULE REMINDER BATCH]
+> This is a scheduled message from the user
+> reminders_json: [{"schedule_id":"schedule-3115f249-01b2-40e9-a9da-680d1b5636d9","occurrence_at":"2026-12-29T14:36:25.906Z","reminder_prompt":"用 plugin_updates_check 跑一轮插件更新检查。如果有 updates 大于 0：用 notify_wechat 给阿冉发一条简短消息，列出有新版本的插件（名字、当前版本→新版本），一句话；如果没有更新：不要发微信，只在会话里回一句「无更新」就行。"}]
+
+### 2026-12-29 22:36 · BlueFish
+
+> Time sampled while preparing turn 15, step 1: 2026-12-29T22:36:26+08:00[Asia/Shanghai]
+> Browser time zone for this request: unavailable. Ask the user to clarify otherwise-unqualified dates and times.
+> Elapsed since the preceding model-visible message: 10h 23m 22s.
+
+### 2026-12-29 22:37 · 小鱼
+
+> 阿冉，插件更新检查跑完了：12 个有新版本，微信已发你（其中 2 个要 DSH≥0.3/0.4 先别升、video-skin 要重打补丁），3 个没查成（qq-bridge、wechat-plugin、whale-widget）(￣▽￣)
+>
+> 阿冉，现在 59.1%（约 62 万 token），又涨了 5 个点，该换房啦——说一声「换房」自动交接，或你打 `/compact` 压一下继续。
+
+### 2026-12-29 23:50 · BlueFish
+
+> 我们这次项目用的什么语言
+
+### 2026-12-29 23:50 · BlueFish
+
+> Time sampled while preparing turn 19, step 1: 2026-12-29T23:50:23+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 2d 9h 58m 5s.
+
+### 2026-12-29 23:50 · 小鱼
+
+> 阿冉，这次项目主要两种语言，别混着说 🐟
+>
+> - **FPGA 硬件设计：Verilog HDL**（硬件描述语言，不是软件编程语言）—— `sobel.v`、`motion_detect_rv.v`… 啊不对，是 `sobel.v`、`motion_detect_wr.v`、`color_detect.v`、`top_cam.v`、`uart_*.v` 这些 `.v` 文件；仿真测试台 `tb_sobel.v` 也是 Verilog。**板上没有软核 CPU，没有 C 程序**。
+> - **上位机：Python 3**——`host_gui.py` 用 tkinter 写界面，pyserial 走串口，Pillow/ffmpeg 抓帧截图。
+> - 另外还有 **Tcl/SDC** 这些工具脚本和约束文件（`DefaultFlow.tcl`、`top.sdc`），不算设计语言。
+>
+> 一句话版：「FPGA 侧用 Verilog HDL 写 RTL，仿真用 ModelSim；电脑上位机用 Python 3 和 tkinter；没有用 C，也没有软核 CPU。」
+
+### 2026-12-30 01:55 · BlueFish
+
+> 改回来吧，我现在一个人玩
+
+### 2026-12-30 01:55 · BlueFish
+
+> Time sampled while preparing turn 47, step 1: 2026-12-30T01:55:33+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 3h 44m 44s.
