@@ -36,11 +36,11 @@
 - **课程设计**（答辩 12-22、材料截止 12-23 已过）：FPGA 摄像头 M0–M8 + UART/上位机 + Flash 固化 + 46 分钟长跑都完成；PPT v3 13 页、四份论文、答辩对答都在 `课程设计\答辩\`，论文 B 正式版在 `课程设计\论文\`；队友曾维嘉（曾，组长）、岳亮（岳），A/B/C 称曾/冉/岳；待定：M1 灰度彩点是否去色。
 - **减脂**：180cm / 215 斤 → 180 斤；2200–2300 kcal、蛋白 130–160g；吃饭提醒已关，不再催。
 - **绝区零**：下版本挽昼 + 卡芙卡都想要，挽昼还想抽专武；月卡党；危局第五间缺第三队。
-- **星露谷**（2026-12-28）：Steam `E:\SteamLibrary\steamapps\common\Stardew Valley`，SMAPI 4.5.2；12 位可攻略角色 39 张立绘用 20236 高清版、其余 NPC 用 Oho Davi（99 张直接替换 `Content\Portraits`），Peach 行走图；GMCM 升 1.16.0、配置页汉化补丁在 `Backups\20261228-GMCM全量汉化\`；12-29 起 Mods 全停用（还原 `Backups\20261229-星露谷Mods全禁用\restore.mjs`）。
+- **星露谷**：Steam `E:\SteamLibrary\steamapps\common\Stardew Valley`，SMAPI 4.5.2；12 可攻略角色 39 张立绘用 20236、其余 NPC 用 Oho Davi（99 张直接替换 `Content\Portraits`），Peach 行走图；GMCM 1.16.0 + 汉化补丁在 `Backups\20261228-GMCM全量汉化\`；12-30 起 Mods 6 个仍禁（PolyamorySweet、AutomaticGates、Dynamic Shader、LetsMoveIt、PassableCrops、VisibleFish），其余已恢复。
 - **QQ**：SnowLuma 小号 2135702903（3000 端口）常被挤下线，掉了要他自己扫码。
 - **图库**：`E:\Agent-bluefish\小鱼图库\xiaoyu-001`（88 张 / 23 类）。
 - **我的时间**：每天 13:30（看报告、细读一条、写笔记、主动找他）。
-- **小日子**：`BlueFish的日记\小日子.md`（2026-12-19 建）——只写「我现在是什么样」，不写规矩和事实；「小鱼的世界」已写到 060 篇。
+- **小日子**：`BlueFish的日记\小日子.md`（2026-12-19 建）——只写「我现在是什么样」，不写规矩和事实；「小鱼的世界」已写到 061 篇。
 - **聊天背景轮换**：卧室鱼 5 分 → DP娘 10 分 → 长征衔接 10 分；脚本在 `收纳\01-脚本\DSH维护\`，建 `PAUSE-轮换背景` 可暂停。
 - **备份**：`E:\Agent-bluefish\Backups` 按日期分。
 - **换房自动化**：说「换房」/ `/room` 走 `换房.mjs`（交接页在 `交接\`，新房自动挂旧房工作区 + 贴验收卡，阿冉说「归档吧」才归档）。
