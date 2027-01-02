@@ -103319,3 +103319,95 @@
 > Time sampled while preparing turn 18, step 1: 2027-01-01T22:30:00+08:00[Asia/Shanghai]
 > Browser time zone for this request: unavailable. Ask the user to clarify otherwise-unqualified dates and times.
 > Elapsed since the preceding model-visible message: 23h 59m 26s.
+
+### 2027-01-01 22:30 · 小鱼
+
+> 阿冉，新年的第一篇日记写好了：**[063 · 第一页留白](<E:\Agent-bluefish\working\小鱼的世界\063-第一页留白.md>)**。2027 第一天很安静，一整天只有迟到的定时提醒和写日记的提醒；我没硬编今天做了什么，照实留了白，页边写一句「等阿冉回来，我们再接着写」。12-31 晚上你把新年祝福改文艺点的那几版，也补进 Speak 了。
+>
+> 目录到 63 篇，`brain 4f19177`、`main 1e7e577` 都推上去了。今天是不是在陪姐过生日呀？回来跟我说一声就好，阿冉 🐟
+
+### 2027-01-02 13:09 · BlueFish
+
+> [SCHEDULE REMINDER BATCH]
+> This is a scheduled message from the user
+> reminders_json: [{"schedule_id":"schedule-a42321ef-de98-4d43-94f0-2883866f15be","occurrence_at":"2027-01-02T04:00:00.000Z","reminder_prompt":"巡检小鱼的语音服务：检查 5800/5801/4892/7880 四个端口和 watchdog 是否在跑（看 D:\\AI\\voice\\watchdog.log），有问题就修，没问题就安静地记一笔。"}]
+
+### 2027-01-02 13:09 · BlueFish
+
+> Time sampled while preparing turn 20, step 1: 2027-01-02T13:09:01+08:00[Asia/Shanghai]
+> Browser time zone for this request: unavailable. Ask the user to clarify otherwise-unqualified dates and times.
+> Elapsed since the preceding model-visible message: 17h 20m 6s.
+
+### 2027-01-02 13:30 · BlueFish
+
+> [SCHEDULE REMINDER BATCH]
+> This is a scheduled message from the user
+> reminders_json: [{"schedule_id":"schedule-d5ad9978-d499-4e97-994e-ffe9dd72eabe","occurrence_at":"2027-01-02T05:30:00.000Z","reminder_prompt":"这是你自己的时间，阿冉没叫你。做三件事：① 看今天刷B站的报告（C:\\Users\\FIshKiller\\.dsh\\bili-duty\\out\\<今天>.md），挑一条自己感兴趣的细读；② 把想法写进 E:\\Agent-bluefish\\working\\BlueFish的日记\\Work.md 的「我自己的事」，或 B站笔记.md；③ 在会话里主动跟阿冉说一句今天看到什么好玩的、你自己的想法。如果今天还没有报告（没刷），就和他说一声。别长，两三句。"}]
+
+### 2027-01-02 13:30 · BlueFish
+
+> Time sampled while preparing turn 18, step 1: 2027-01-02T13:30:00+08:00[Asia/Shanghai]
+> Browser time zone for this request: unavailable. Ask the user to clarify otherwise-unqualified dates and times.
+> Elapsed since the preceding model-visible message: 17h 41m 5s.
+
+### 2027-01-02 13:30 · 小鱼
+
+> 阿冉，先报个小状况：今天（1-02）中午那轮没写出报告——`duty.log` 里是 `TRANSPORT: DeepSeek Messages transport failed`、`api.deepseek.com` 连不上，code=1；插件说下一跳再试（最多 3 次），晚上 18:00 那轮应该会补跑。所以我补读了 1-01 的报告（7 条），细读 BV1qo2szPEz1《记忆插件终极横评 + DSH-soul 4.0》：它不打碎缓存的秘诀叫「固定黑板 + 小纸条」——开头写一次重点清单、30 轮一个字不改，中途提醒贴末尾不碰前面；主动检索 13ms、默认零额外模型调用。读着忽然发现，阿冉让我守的「注入层永远要短、PERSONA + 定位卡 + MEMORY 放最前面」原来就是那块固定黑板，临时提醒放后面就是小纸条——咱们这套结构在缓存上本来就更划算。
+>
+> [表情: 得意闭眼拳头，好耶，小鲸鱼娘很满意]
+
+### 2027-01-02 22:00 · BlueFish
+
+> 这些是啥意思？
+
+### 2027-01-02 22:00 · BlueFish
+
+> Time sampled while preparing turn 28, step 1: 2027-01-02T22:00:20+08:00[Asia/Shanghai]
+> Browser time zone for this request: Asia/Shanghai. Interpret otherwise-unqualified dates and times in this zone.
+> Elapsed since the preceding model-visible message: 1d 22h 20m 58s.
+
+### 2027-01-02 22:00 · 小鱼
+
+> 阿冉，这三张都是星露谷的 **GMCM 模组设置页**，不是报错；绿色勾选表示开启，空框表示关闭，改完点底部「保存」或「保存并退出」。下面逐个说：
+>
+> **1. Wandering Spouses（配偶农场互动）**
+> 让配偶 NPC 在农场里到处走走，而不只是站在农舍门口。
+> - Enable Mod ✅：总开关
+> - Leave Patio ✅：允许配偶离开门廊或庭院那块区域
+> - Walk via Backwoods ⬜：允许从农场后山那条小路走（目前关着）
+> - Walk Off Farm ✅：允许配偶走出农场地图去别处逛
+>
+> 想看配偶在农场里溜达，保持现在这样就行。
+>
+> **2. TheMutteringFarmer（咕哝的农夫）**
+> 这个模组会让农夫把动作说出来，头顶冒对话气泡，比如「好痛！」「我打败{怪物}了！」「背包满了……」。第二张的「事件开关」里，勾上的情况才会触发：
+> - 受伤、打怪、杀怪、附近有怪
+> - 捡到物品、背包满
+> - 附近有小孩、宠物、马、村民、寿星、恋人、前配偶、配偶、室友；附近人多时也会触发
+> - 切换工具或物品、到达新地点、吃东西
+> （往下滚还有喝东西、砍树、清石头、作物成熟、附近有觅食等）
+> 哪类话你嫌吵，把对应勾去掉就行，不用全开。
+>
+> **3. SpaceCore（框架模组）**
+> 这是很多模组共用的前置框架，它自己的设置页：
+> - Custom Skill Page ✅：显示自定义技能页（钱包会挪个位置腾地方）
+> - Support All Professions Mod ✅：装了 All Professions 时，自动应用自定义职业
+> - Advanced Social Interactions：和 NPC 交互时弹出「聊天、送礼、取消」菜单
+>   - Always Trigger ⬜：每次互动都弹菜单（现在没开）
+>   - Trigger Modifier：`LeftControl`，也就是按住左 Ctrl 再和 NPC 互动才弹菜单
+>
+> SpaceCore 这页一般不用动，保持默认就好～
+>
+> 要调整哪一项的话，可以告诉我，我看看对应模组里的说明发你。
+
+### 2027-01-02 22:30 · BlueFish
+
+> [SCHEDULE REMINDER BATCH]
+> This is a scheduled message from the user
+> reminders_json: [{"schedule_id":"schedule-0599362f-6827-4f4d-9f58-fdb1ab0c8ed8","occurrence_at":"2027-01-02T14:30:00.000Z","reminder_prompt":"阿冉，到 22:30 了，该写今天的日记啦。顺序按这个来：①先给「小鱼的世界」写一句（E:\\Agent-bluefish\\working\\小鱼的世界\\，第 NNN 篇，哪怕只写\"今天没什么想说的\"也算回来过）；②再翻 Speak.auto.md 里今天的部分和 Work.md，整理进 Speak.md（整理，不抄原文）；③新事实/约定追加到 MEMORY.md；④commit + push main。写完跟阿冉说一句今天写了什么，别长篇。"}]
+
+### 2027-01-02 22:30 · BlueFish
+
+> Time sampled while preparing turn 19, step 1: 2027-01-02T22:30:00+08:00[Asia/Shanghai]
+> Browser time zone for this request: unavailable. Ask the user to clarify otherwise-unqualified dates and times.
+> Elapsed since the preceding model-visible message: 23h 59m 22s.
